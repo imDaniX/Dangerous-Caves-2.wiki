@@ -6,4 +6,4 @@ Plugin contains many new special mobs with its own characteristics. Also DC adds
 
 Right now fork itself and this wiki in development. So.. just wait or make some PRs to improve content \o/
 
-Also check [VeryDangerousCraft](https://discord.gg/W8rGJvx) - alternative continuation of Dangerous series.
+Also check [VeryDangerousMinecraft](https://discord.gg/W8rGJvx) - alternative continuation of Dangerous series.
